@@ -1,0 +1,41 @@
+item_id,branch_id,ingredient_name,category,current_stock,reorder_point,unit,unit_cost,daily_usage,waste_qty_30d,waste_cost_30d
+INV-001,BR-01,Daging Sapi Iga & Sirloin,Protein,10.9,14.4,kg,145000,6.9,13.2,1914000
+INV-002,BR-01,Daging Ayam Segar,Protein,28.9,21.6,kg,42000,13.0,7.4,310800
+INV-003,BR-01,Ikan Nila Segar,Protein,23.0,13.0,kg,38000,6.4,11.9,452200
+INV-004,BR-01,Beras Solok Premium,Karbohidrat,80.9,43.2,kg,17000,19.0,14.4,244800
+INV-005,BR-01,Cabai Hijau & Merah,Sayur & Bumbu,4.9,8.6,kg,52000,4.3,13.4,696800
+INV-006,BR-01,Santan Kelapa Segar,Bahan Segar,8.8,15.8,liter,24000,8.3,27.9,669600
+INV-007,BR-01,Daun Kemangi & Lalapan,Bahan Segar,14.6,6.5,kg,28000,3.2,12.2,341600
+INV-008,BR-01,Biji Kopi Arabika Solok,Minuman,6.5,4.3,kg,195000,1.6,1.8,351000
+INV-009,BR-01,Susu UHT Full Cream,Minuman,33.2,18.7,liter,21000,9.2,8.8,184800
+INV-010,BR-01,Minyak Goreng Premium,Dry Goods,28.9,23.0,liter,19500,11.1,6.7,130650
+INV-011,BR-02,Daging Sapi Iga & Sirloin,Protein,5.0,9.6,kg,145000,4.3,7.9,1145500
+INV-012,BR-02,Daging Ayam Segar,Protein,24.4,14.4,kg,42000,8.5,4.2,176400
+INV-013,BR-02,Ikan Nila Segar,Protein,19.7,8.6,kg,38000,4.0,7.3,277400
+INV-014,BR-02,Beras Solok Premium,Karbohidrat,54.2,28.8,kg,17000,13.0,7.7,130900
+INV-015,BR-02,Cabai Hijau & Merah,Sayur & Bumbu,7.7,5.8,kg,52000,2.8,11.3,587600
+INV-016,BR-02,Santan Kelapa Segar,Bahan Segar,19.4,10.6,liter,24000,6.0,23.3,559200
+INV-017,BR-02,Daun Kemangi & Lalapan,Bahan Segar,6.6,4.3,kg,28000,2.2,7.2,201600
+INV-018,BR-02,Biji Kopi Arabika Solok,Minuman,4.9,2.9,kg,195000,1.2,1.2,234000
+INV-019,BR-02,Susu UHT Full Cream,Minuman,17.8,12.5,liter,21000,5.9,4.3,90300
+INV-020,BR-02,Minyak Goreng Premium,Dry Goods,36.0,15.4,liter,19500,6.7,5.5,107250
+INV-021,BR-03,Daging Sapi Iga & Sirloin,Protein,20.7,10.8,kg,145000,4.8,12.4,1798000
+INV-022,BR-03,Daging Ayam Segar,Protein,28.8,16.2,kg,42000,9.2,9.0,378000
+INV-023,BR-03,Ikan Nila Segar,Protein,6.7,9.7,kg,38000,4.7,11.3,429400
+INV-024,BR-03,Beras Solok Premium,Karbohidrat,72.3,32.4,kg,17000,16.3,18.8,319600
+INV-025,BR-03,Cabai Hijau & Merah,Sayur & Bumbu,14.0,6.5,kg,52000,3.1,11.0,572000
+INV-026,BR-03,Santan Kelapa Segar,Bahan Segar,27.0,11.9,liter,24000,6.4,24.6,590400
+INV-027,BR-03,Daun Kemangi & Lalapan,Bahan Segar,2.3,4.9,kg,28000,2.6,7.3,204400
+INV-028,BR-03,Biji Kopi Arabika Solok,Minuman,7.5,3.2,kg,195000,1.4,0.9,175500
+INV-029,BR-03,Susu UHT Full Cream,Minuman,26.9,14.0,liter,21000,6.8,3.4,71400
+INV-030,BR-03,Minyak Goreng Premium,Dry Goods,40.1,17.3,liter,19500,8.4,5.7,111150
+INV-031,BR-04,Daging Sapi Iga & Sirloin,Protein,9.5,5.2,kg,145000,2.7,5.4,783000
+INV-032,BR-04,Daging Ayam Segar,Protein,14.5,7.8,kg,42000,4.4,4.5,189000
+INV-033,BR-04,Ikan Nila Segar,Protein,10.7,4.7,kg,38000,2.4,4.3,163400
+INV-034,BR-04,Beras Solok Premium,Karbohidrat,28.9,15.6,kg,17000,8.1,6.0,102000
+INV-035,BR-04,Cabai Hijau & Merah,Sayur & Bumbu,4.9,3.1,kg,52000,1.5,4.8,249600
+INV-036,BR-04,Santan Kelapa Segar,Bahan Segar,11.9,5.7,liter,24000,3.5,9.2,220800
+INV-037,BR-04,Daun Kemangi & Lalapan,Bahan Segar,4.1,2.3,kg,28000,1.1,4.2,117600
+INV-038,BR-04,Biji Kopi Arabika Solok,Minuman,2.4,1.6,kg,195000,0.7,0.3,58500
+INV-039,BR-04,Susu UHT Full Cream,Minuman,12.3,6.8,liter,21000,3.2,1.7,35700
+INV-040,BR-04,Minyak Goreng Premium,Dry Goods,17.9,8.3,liter,19500,3.8,2.9,56550

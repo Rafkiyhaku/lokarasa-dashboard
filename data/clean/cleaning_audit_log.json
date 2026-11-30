@@ -1,0 +1,47 @@
+[
+  {
+    "masalah": "Data duplikat (orders.order_id)",
+    "jumlah_ditemukan": 18,
+    "teknik": "drop_duplicates(subset=['order_id'], keep='first')",
+    "alasan": "Mencegah penghitungan ganda pada total omzet dan jumlah pesanan.",
+    "jumlah_setelah": 0,
+    "jumlah_baris_sebelum": "orders: 2142",
+    "jumlah_baris_sesudah": "orders: 2124"
+  },
+  {
+    "masalah": "Tipe data salah (menu_cost.selling_price bukan numerik)",
+    "jumlah_ditemukan": 2,
+    "teknik": "Regex stripping non-digit & konversi integer; parsing datetime",
+    "alasan": "Agar kalkulasi margin menu dan agregasi waktu berjalan akurat.",
+    "jumlah_setelah": 0,
+    "jumlah_baris_sebelum": "menu_cost: 16",
+    "jumlah_baris_sesudah": "menu_cost: 16"
+  },
+  {
+    "masalah": "Format tidak konsisten (orders.order_type)",
+    "jumlah_ditemukan": 45,
+    "teknik": "Normalisasi strip/lowercase + mapping ke 3 kategori baku (tanpa fillna)",
+    "alasan": "Menghindari pemecahan kategori yang sama pada grafik dan filter.",
+    "jumlah_setelah": 0,
+    "jumlah_baris_sebelum": "orders: 2124",
+    "jumlah_baris_sesudah": "orders: 2124"
+  },
+  {
+    "masalah": "Outlier tidak wajar (orders.prep_time_min < 2 atau > 60 mnt)",
+    "jumlah_ditemukan": 10,
+    "teknik": "Konversi outlier ekstrem menjadi NaN lalu imputasi median per cabang",
+    "alasan": "Nilai negatif (-5 mnt) dan 185 mnt adalah error pencatatan yang mendistorsi rata-rata.",
+    "jumlah_setelah": 0,
+    "jumlah_baris_sebelum": "orders: 2124",
+    "jumlah_baris_sesudah": "orders: 2124"
+  },
+  {
+    "masalah": "Nilai kosong (prep_time_min, payment_method, review_text)",
+    "jumlah_ditemukan": 57,
+    "teknik": "Imputasi median (prep_time), modus (payment), drop kosong (review_text)",
+    "alasan": "Menjaga distribusi numerik tetap stabil sekaligus mencegah bias pada analisis teks.",
+    "jumlah_setelah": 0,
+    "jumlah_baris_sebelum": "orders: 2124, feedback: 613",
+    "jumlah_baris_sesudah": "orders: 2124, feedback: 598"
+  }
+]

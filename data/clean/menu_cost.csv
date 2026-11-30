@@ -1,0 +1,17 @@
+menu_id,menu_name,category,station,selling_price,food_cost,target_prep_min,unit_profit,margin_pct,low_margin_flag
+MN-01,Iga Bakar Sambal Ijo,Main Course,Grill,62000,49500,15,12500,20.16,True
+MN-02,Beef Rendang Bowl,Main Course,Wok,48000,37500,12,10500,21.88,True
+MN-03,Ayam Bakar Madu Rempah,Main Course,Grill,42000,22000,15,20000,47.62,False
+MN-04,Nasi Goreng Dendeng Balado,Main Course,Wok,39000,18500,10,20500,52.56,False
+MN-05,Sate Maranggi Loka,Main Course,Grill,54000,41500,15,12500,23.15,True
+MN-06,Soto Padang Spesial,Main Course,Wok,38000,17000,10,21000,55.26,False
+MN-07,Ikan Nila Bakar Rica,Main Course,Grill,46000,27000,15,19000,41.3,False
+MN-08,Tahu Cabe Garam,Appetizer,Fryer,24000,8500,8,15500,64.58,False
+MN-09,Perkedel Jagung Renyah,Appetizer,Fryer,22000,7500,8,14500,65.91,False
+MN-10,Singkong Thailand Keju,Appetizer,Fryer,25000,9500,9,15500,62.0,False
+MN-11,Es Kopi Susu Aren,Beverage,Bar,26000,8200,5,17800,68.46,False
+MN-12,Teh Talua Modern,Beverage,Bar,24000,7800,6,16200,67.5,False
+MN-13,Es Jeruk Kasturi Mint,Beverage,Bar,20000,5500,5,14500,72.5,False
+MN-14,Matcha Latte Nusantara,Beverage,Bar,29000,11000,5,18000,62.07,False
+MN-15,Es Campur Durian Loka,Dessert,Bar,32000,19500,6,12500,39.06,False
+MN-16,Pisang Goreng Gula Aren,Dessert,Fryer,24000,8000,8,16000,66.67,False

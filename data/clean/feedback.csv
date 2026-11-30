@@ -1,0 +1,599 @@
+feedback_id,order_id,branch_id,rating,sentiment,review_text,review_date
+FB-0001,ORD-01366,BR-04,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-20
+FB-0002,ORD-01038,BR-01,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-15
+FB-0003,ORD-01109,BR-03,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-17
+FB-0004,ORD-02048,BR-03,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-29
+FB-0005,ORD-00549,BR-03,2,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-08
+FB-0006,ORD-02087,BR-03,3,Negatif,Makanan enak tapi penyajian lama banget hampir setengah jam menunggu pesanan,2026-10-30
+FB-0007,ORD-00431,BR-01,2,Negatif,Makanan enak tapi penyajian lama banget hampir setengah jam menunggu pesanan,2026-10-07
+FB-0008,ORD-01019,BR-04,2,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-15
+FB-0009,ORD-00433,BR-02,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-07
+FB-0010,ORD-01525,BR-02,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-22
+FB-0011,ORD-01579,BR-01,1,Negatif,Makanan enak tapi penyajian lama banget hampir setengah jam menunggu pesanan,2026-10-23
+FB-0012,ORD-01631,BR-04,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-24
+FB-0013,ORD-00261,BR-03,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-04
+FB-0014,ORD-01681,BR-03,3,Negatif,Tunggu lama sekali di jam sibuk malam staff kewalahan pesanan iga bakar telat,2026-10-24
+FB-0015,ORD-00073,BR-02,3,Negatif,Tunggu lama sekali di jam sibuk malam staff kewalahan pesanan iga bakar telat,2026-10-02
+FB-0016,ORD-01149,BR-01,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-17
+FB-0017,ORD-01413,BR-02,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-20
+FB-0018,ORD-00365,BR-04,4,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-05
+FB-0019,ORD-01442,BR-03,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-21
+FB-0020,ORD-01129,BR-03,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-17
+FB-0021,ORD-00068,BR-03,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-01
+FB-0022,ORD-01016,BR-01,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-15
+FB-0023,ORD-00131,BR-04,3,Negatif,Makanan enak tapi penyajian lama banget hampir setengah jam menunggu pesanan,2026-10-02
+FB-0024,ORD-01315,BR-02,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-19
+FB-0025,ORD-01743,BR-03,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-25
+FB-0026,ORD-01365,BR-01,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-20
+FB-0027,ORD-00564,BR-03,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-09
+FB-0028,ORD-00906,BR-04,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-13
+FB-0029,ORD-01545,BR-02,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-22
+FB-0030,ORD-02023,BR-01,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-29
+FB-0031,ORD-01680,BR-01,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-24
+FB-0032,ORD-00390,BR-01,1,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-06
+FB-0033,ORD-01294,BR-02,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-19
+FB-0035,ORD-01699,BR-03,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-24
+FB-0036,ORD-00337,BR-02,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-05
+FB-0037,ORD-00030,BR-03,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-01
+FB-0038,ORD-01904,BR-03,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-27
+FB-0039,ORD-00811,BR-02,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-12
+FB-0040,ORD-00301,BR-04,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-04
+FB-0041,ORD-01310,BR-03,3,Netral,Minuman cepat datang makanan utama agak lama tapi secara umum masih oke,2026-10-19
+FB-0042,ORD-00514,BR-03,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-08
+FB-0043,ORD-00281,BR-01,2,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-04
+FB-0044,ORD-01001,BR-01,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-15
+FB-0045,ORD-00367,BR-04,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-05
+FB-0046,ORD-00106,BR-03,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-02
+FB-0047,ORD-00767,BR-03,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-11
+FB-0048,ORD-00264,BR-03,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-04
+FB-0049,ORD-01474,BR-03,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-21
+FB-0050,ORD-00609,BR-01,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-09
+FB-0051,ORD-00573,BR-01,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-09
+FB-0052,ORD-00774,BR-03,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-11
+FB-0053,ORD-00059,BR-01,1,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-01
+FB-0054,ORD-00410,BR-02,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-06
+FB-0055,ORD-01415,BR-01,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-20
+FB-0056,ORD-02091,BR-01,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-30
+FB-0057,ORD-01039,BR-02,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-15
+FB-0058,ORD-01061,BR-01,2,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-16
+FB-0059,ORD-01921,BR-02,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-27
+FB-0060,ORD-00709,BR-04,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-10
+FB-0061,ORD-01619,BR-01,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-23
+FB-0062,ORD-01578,BR-03,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-23
+FB-0063,ORD-02070,BR-01,3,Negatif,Makanan enak tapi penyajian lama banget hampir setengah jam menunggu pesanan,2026-10-30
+FB-0064,ORD-00640,BR-03,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-10
+FB-0065,ORD-00554,BR-02,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-09
+FB-0066,ORD-00319,BR-03,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-05
+FB-0067,ORD-01005,BR-01,2,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-15
+FB-0068,ORD-01522,BR-03,3,Negatif,Tunggu lama sekali di jam sibuk malam staff kewalahan pesanan iga bakar telat,2026-10-22
+FB-0069,ORD-01960,BR-01,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-28
+FB-0070,ORD-00569,BR-01,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-09
+FB-0071,ORD-01168,BR-03,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-17
+FB-0073,ORD-01458,BR-01,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-21
+FB-0074,ORD-01470,BR-02,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-21
+FB-0075,ORD-01296,BR-03,2,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-19
+FB-0077,ORD-00266,BR-03,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-04
+FB-0078,ORD-01127,BR-03,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-17
+FB-0079,ORD-00761,BR-02,4,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-11
+FB-0080,ORD-01853,BR-04,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-26
+FB-0081,ORD-01926,BR-02,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-28
+FB-0082,ORD-00358,BR-03,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-05
+FB-0083,ORD-01536,BR-02,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-22
+FB-0085,ORD-01963,BR-01,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-28
+FB-0086,ORD-01228,BR-02,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-18
+FB-0087,ORD-02042,BR-01,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-29
+FB-0088,ORD-01874,BR-01,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-27
+FB-0089,ORD-02005,BR-01,2,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-29
+FB-0090,ORD-00311,BR-03,3,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-05
+FB-0091,ORD-01161,BR-02,1,Negatif,Makanan enak tapi penyajian lama banget hampir setengah jam menunggu pesanan,2026-10-17
+FB-0092,ORD-02008,BR-01,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-29
+FB-0093,ORD-01349,BR-02,2,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-19
+FB-0094,ORD-00072,BR-01,3,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-01
+FB-0095,ORD-01623,BR-02,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-24
+FB-0096,ORD-00595,BR-01,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-09
+FB-0097,ORD-01957,BR-03,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-28
+FB-0098,ORD-01194,BR-03,2,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-18
+FB-0100,ORD-00912,BR-01,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-13
+FB-0101,ORD-01832,BR-02,2,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-26
+FB-0102,ORD-00850,BR-01,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-12
+FB-0103,ORD-00499,BR-01,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-08
+FB-0104,ORD-00105,BR-01,2,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-02
+FB-0105,ORD-00633,BR-01,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-10
+FB-0106,ORD-00772,BR-02,3,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-11
+FB-0107,ORD-01854,BR-03,2,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-26
+FB-0108,ORD-01726,BR-02,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-25
+FB-0109,ORD-00582,BR-01,3,Negatif,Makanan enak tapi penyajian lama banget hampir setengah jam menunggu pesanan,2026-10-09
+FB-0110,ORD-00118,BR-01,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-02
+FB-0111,ORD-01060,BR-01,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-16
+FB-0112,ORD-00248,BR-02,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-04
+FB-0113,ORD-01256,BR-03,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-18
+FB-0114,ORD-00135,BR-01,3,Netral,Minuman cepat datang makanan utama agak lama tapi secara umum masih oke,2026-10-03
+FB-0115,ORD-02052,BR-01,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-30
+FB-0116,ORD-01465,BR-03,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-21
+FB-0117,ORD-00526,BR-02,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-08
+FB-0118,ORD-01979,BR-03,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-28
+FB-0119,ORD-01305,BR-02,4,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-19
+FB-0120,ORD-02040,BR-02,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-29
+FB-0121,ORD-00736,BR-01,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-11
+FB-0122,ORD-01920,BR-01,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-27
+FB-0123,ORD-01733,BR-02,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-25
+FB-0124,ORD-00539,BR-01,2,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-08
+FB-0125,ORD-01023,BR-01,1,Negatif,Tunggu lama sekali di jam sibuk malam staff kewalahan pesanan iga bakar telat,2026-10-15
+FB-0126,ORD-00977,BR-03,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-14
+FB-0127,ORD-01894,BR-03,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-27
+FB-0128,ORD-00937,BR-01,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-14
+FB-0129,ORD-01150,BR-02,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-17
+FB-0130,ORD-01104,BR-03,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-17
+FB-0131,ORD-02112,BR-04,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-30
+FB-0132,ORD-00382,BR-01,3,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-06
+FB-0133,ORD-01473,BR-01,4,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-21
+FB-0134,ORD-00703,BR-02,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-10
+FB-0135,ORD-01880,BR-01,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-27
+FB-0136,ORD-01965,BR-01,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-28
+FB-0137,ORD-00621,BR-01,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-10
+FB-0138,ORD-01240,BR-01,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-18
+FB-0139,ORD-01717,BR-01,2,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-25
+FB-0140,ORD-00482,BR-01,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-07
+FB-0141,ORD-01497,BR-02,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-22
+FB-0142,ORD-01870,BR-04,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-27
+FB-0143,ORD-01090,BR-04,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-16
+FB-0144,ORD-02055,BR-01,4,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-30
+FB-0145,ORD-00504,BR-04,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-08
+FB-0146,ORD-00951,BR-01,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-14
+FB-0147,ORD-02102,BR-01,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-30
+FB-0148,ORD-00707,BR-01,4,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-10
+FB-0149,ORD-00862,BR-03,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-13
+FB-0150,ORD-00958,BR-01,2,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-14
+FB-0151,ORD-01155,BR-02,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-17
+FB-0152,ORD-00645,BR-04,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-10
+FB-0153,ORD-00802,BR-01,1,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-12
+FB-0154,ORD-01333,BR-01,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-19
+FB-0155,ORD-01599,BR-04,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-23
+FB-0156,ORD-00618,BR-02,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-09
+FB-0157,ORD-00122,BR-02,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-02
+FB-0158,ORD-00798,BR-02,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-12
+FB-0159,ORD-01927,BR-01,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-28
+FB-0160,ORD-00933,BR-03,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-14
+FB-0161,ORD-01765,BR-01,3,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-25
+FB-0162,ORD-01492,BR-01,3,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-21
+FB-0163,ORD-01706,BR-03,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-25
+FB-0164,ORD-00921,BR-01,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-13
+FB-0165,ORD-00220,BR-03,2,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-03
+FB-0166,ORD-00467,BR-01,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-07
+FB-0167,ORD-01219,BR-01,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-18
+FB-0168,ORD-00735,BR-03,4,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-11
+FB-0169,ORD-01332,BR-01,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-19
+FB-0170,ORD-01136,BR-02,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-17
+FB-0171,ORD-00219,BR-02,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-03
+FB-0172,ORD-00127,BR-01,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-02
+FB-0173,ORD-01426,BR-03,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-21
+FB-0174,ORD-01701,BR-03,2,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-24
+FB-0175,ORD-01851,BR-03,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-26
+FB-0177,ORD-00818,BR-03,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-12
+FB-0178,ORD-00142,BR-02,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-03
+FB-0179,ORD-00502,BR-02,4,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-08
+FB-0180,ORD-02012,BR-01,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-29
+FB-0181,ORD-00310,BR-02,2,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-05
+FB-0182,ORD-00411,BR-02,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-06
+FB-0183,ORD-01207,BR-03,4,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-18
+FB-0184,ORD-01394,BR-02,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-20
+FB-0185,ORD-00833,BR-02,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-12
+FB-0186,ORD-01021,BR-01,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-15
+FB-0187,ORD-00116,BR-02,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-02
+FB-0188,ORD-01027,BR-03,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-15
+FB-0189,ORD-00646,BR-02,3,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-10
+FB-0190,ORD-00575,BR-02,2,Negatif,Tunggu lama sekali di jam sibuk malam staff kewalahan pesanan iga bakar telat,2026-10-09
+FB-0191,ORD-00439,BR-03,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-07
+FB-0192,ORD-00790,BR-02,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-11
+FB-0193,ORD-00625,BR-03,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-10
+FB-0194,ORD-01047,BR-04,4,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-16
+FB-0195,ORD-00242,BR-03,4,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-04
+FB-0196,ORD-01542,BR-01,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-22
+FB-0197,ORD-00628,BR-04,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-10
+FB-0198,ORD-01003,BR-04,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-15
+FB-0199,ORD-01218,BR-01,2,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-18
+FB-0200,ORD-00318,BR-02,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-05
+FB-0201,ORD-00383,BR-01,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-06
+FB-0202,ORD-00788,BR-02,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-11
+FB-0203,ORD-01621,BR-01,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-23
+FB-0204,ORD-01639,BR-03,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-24
+FB-0205,ORD-01114,BR-01,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-17
+FB-0206,ORD-01809,BR-01,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-26
+FB-0207,ORD-00647,BR-01,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-10
+FB-0208,ORD-00920,BR-02,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-13
+FB-0209,ORD-00558,BR-04,2,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-09
+FB-0210,ORD-00246,BR-01,3,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-04
+FB-0211,ORD-01900,BR-01,3,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-27
+FB-0212,ORD-00976,BR-01,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-14
+FB-0213,ORD-00229,BR-02,4,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-04
+FB-0214,ORD-02115,BR-01,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-30
+FB-0215,ORD-01515,BR-02,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-22
+FB-0216,ORD-00723,BR-01,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-11
+FB-0217,ORD-01148,BR-03,3,Netral,Minuman cepat datang makanan utama agak lama tapi secara umum masih oke,2026-10-17
+FB-0218,ORD-00741,BR-02,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-11
+FB-0219,ORD-00657,BR-01,2,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-10
+FB-0220,ORD-01013,BR-03,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-15
+FB-0221,ORD-01830,BR-03,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-26
+FB-0222,ORD-01035,BR-02,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-15
+FB-0223,ORD-00051,BR-02,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-01
+FB-0224,ORD-00240,BR-01,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-04
+FB-0225,ORD-00446,BR-01,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-07
+FB-0227,ORD-01667,BR-02,4,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-24
+FB-0228,ORD-01711,BR-02,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-25
+FB-0229,ORD-01176,BR-01,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-17
+FB-0230,ORD-01747,BR-02,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-25
+FB-0231,ORD-02100,BR-01,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-30
+FB-0232,ORD-00180,BR-01,3,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-03
+FB-0233,ORD-01242,BR-02,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-18
+FB-0234,ORD-01233,BR-01,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-18
+FB-0235,ORD-01772,BR-03,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-25
+FB-0236,ORD-01749,BR-03,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-25
+FB-0237,ORD-00898,BR-04,4,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-13
+FB-0238,ORD-00257,BR-01,1,Negatif,Tunggu lama sekali di jam sibuk malam staff kewalahan pesanan iga bakar telat,2026-10-04
+FB-0239,ORD-02064,BR-01,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-30
+FB-0240,ORD-01505,BR-03,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-22
+FB-0241,ORD-00024,BR-03,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-01
+FB-0242,ORD-01624,BR-01,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-24
+FB-0243,ORD-00979,BR-03,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-14
+FB-0244,ORD-00066,BR-01,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-01
+FB-0245,ORD-00317,BR-01,2,Negatif,Makanan enak tapi penyajian lama banget hampir setengah jam menunggu pesanan,2026-10-05
+FB-0246,ORD-00197,BR-01,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-03
+FB-0247,ORD-01941,BR-02,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-28
+FB-0248,ORD-01368,BR-01,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-20
+FB-0249,ORD-01974,BR-03,3,Netral,Minuman cepat datang makanan utama agak lama tapi secara umum masih oke,2026-10-28
+FB-0250,ORD-00962,BR-03,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-14
+FB-0251,ORD-00978,BR-02,3,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-14
+FB-0252,ORD-00841,BR-02,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-12
+FB-0253,ORD-00293,BR-04,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-04
+FB-0254,ORD-00550,BR-01,1,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-08
+FB-0255,ORD-00205,BR-02,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-03
+FB-0256,ORD-00680,BR-04,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-10
+FB-0257,ORD-00366,BR-04,4,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-05
+FB-0258,ORD-01425,BR-02,3,Negatif,Makanan enak tapi penyajian lama banget hampir setengah jam menunggu pesanan,2026-10-21
+FB-0259,ORD-02060,BR-03,3,Negatif,Tunggu lama sekali di jam sibuk malam staff kewalahan pesanan iga bakar telat,2026-10-30
+FB-0260,ORD-00943,BR-02,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-14
+FB-0261,ORD-00919,BR-01,1,Negatif,Tunggu lama sekali di jam sibuk malam staff kewalahan pesanan iga bakar telat,2026-10-13
+FB-0262,ORD-01714,BR-01,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-25
+FB-0263,ORD-00803,BR-03,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-12
+FB-0264,ORD-00986,BR-03,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-15
+FB-0265,ORD-00849,BR-01,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-12
+FB-0266,ORD-00775,BR-02,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-11
+FB-0267,ORD-00844,BR-03,1,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-12
+FB-0268,ORD-01388,BR-03,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-20
+FB-0269,ORD-01779,BR-04,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-25
+FB-0270,ORD-00333,BR-01,3,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-05
+FB-0271,ORD-01842,BR-01,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-26
+FB-0272,ORD-00679,BR-02,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-10
+FB-0273,ORD-01284,BR-04,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-18
+FB-0274,ORD-00026,BR-01,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-01
+FB-0275,ORD-01865,BR-01,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-27
+FB-0276,ORD-00082,BR-03,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-02
+FB-0277,ORD-01818,BR-01,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-26
+FB-0278,ORD-00033,BR-02,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-01
+FB-0279,ORD-01351,BR-03,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-20
+FB-0280,ORD-00399,BR-03,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-06
+FB-0281,ORD-01613,BR-03,2,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-23
+FB-0282,ORD-00449,BR-01,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-07
+FB-0283,ORD-00170,BR-02,3,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-03
+FB-0284,ORD-00212,BR-01,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-03
+FB-0285,ORD-01045,BR-03,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-16
+FB-0286,ORD-01213,BR-03,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-18
+FB-0287,ORD-00384,BR-01,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-06
+FB-0288,ORD-00989,BR-03,4,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-15
+FB-0289,ORD-01907,BR-04,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-27
+FB-0290,ORD-01403,BR-01,3,Negatif,Makanan enak tapi penyajian lama banget hampir setengah jam menunggu pesanan,2026-10-20
+FB-0291,ORD-02090,BR-04,2,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-30
+FB-0292,ORD-01153,BR-01,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-17
+FB-0293,ORD-00328,BR-03,3,Negatif,Tunggu lama sekali di jam sibuk malam staff kewalahan pesanan iga bakar telat,2026-10-05
+FB-0294,ORD-01327,BR-02,2,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-19
+FB-0295,ORD-01452,BR-04,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-21
+FB-0296,ORD-00227,BR-03,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-04
+FB-0297,ORD-02051,BR-02,2,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-29
+FB-0299,ORD-01756,BR-04,4,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-25
+FB-0300,ORD-01570,BR-02,3,Netral,Minuman cepat datang makanan utama agak lama tapi secara umum masih oke,2026-10-23
+FB-0301,ORD-01397,BR-04,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-20
+FB-0302,ORD-00062,BR-02,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-01
+FB-0303,ORD-01093,BR-03,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-16
+FB-0304,ORD-00450,BR-01,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-07
+FB-0305,ORD-00077,BR-02,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-02
+FB-0306,ORD-00169,BR-03,2,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-03
+FB-0307,ORD-01369,BR-01,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-20
+FB-0308,ORD-01202,BR-01,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-18
+FB-0309,ORD-01689,BR-01,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-24
+FB-0310,ORD-01108,BR-04,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-17
+FB-0311,ORD-01685,BR-02,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-24
+FB-0312,ORD-02068,BR-01,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-30
+FB-0313,ORD-00047,BR-01,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-01
+FB-0314,ORD-01032,BR-01,1,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-15
+FB-0315,ORD-00377,BR-01,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-06
+FB-0316,ORD-01352,BR-03,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-20
+FB-0317,ORD-00589,BR-01,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-09
+FB-0318,ORD-00080,BR-02,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-02
+FB-0319,ORD-02037,BR-01,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-29
+FB-0320,ORD-01739,BR-02,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-25
+FB-0321,ORD-01858,BR-03,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-26
+FB-0322,ORD-01392,BR-01,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-20
+FB-0323,ORD-01558,BR-03,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-22
+FB-0324,ORD-01815,BR-01,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-26
+FB-0325,ORD-00882,BR-01,4,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-13
+FB-0326,ORD-00031,BR-01,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-01
+FB-0327,ORD-01157,BR-03,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-17
+FB-0328,ORD-01598,BR-03,2,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-23
+FB-0329,ORD-01663,BR-01,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-24
+FB-0330,ORD-01360,BR-01,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-20
+FB-0331,ORD-00865,BR-01,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-13
+FB-0332,ORD-00722,BR-03,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-11
+FB-0333,ORD-00552,BR-02,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-09
+FB-0334,ORD-01638,BR-01,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-24
+FB-0335,ORD-01657,BR-01,3,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-24
+FB-0337,ORD-01664,BR-02,3,Netral,Minuman cepat datang makanan utama agak lama tapi secara umum masih oke,2026-10-24
+FB-0338,ORD-00046,BR-03,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-01
+FB-0339,ORD-01795,BR-03,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-26
+FB-0340,ORD-00175,BR-01,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-03
+FB-0341,ORD-00315,BR-01,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-05
+FB-0342,ORD-00356,BR-04,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-05
+FB-0343,ORD-00455,BR-02,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-07
+FB-0344,ORD-02045,BR-02,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-29
+FB-0345,ORD-00795,BR-04,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-12
+FB-0346,ORD-01495,BR-03,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-22
+FB-0347,ORD-01221,BR-03,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-18
+FB-0348,ORD-01790,BR-03,2,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-25
+FB-0349,ORD-00437,BR-02,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-07
+FB-0350,ORD-00737,BR-01,3,Netral,Minuman cepat datang makanan utama agak lama tapi secara umum masih oke,2026-10-11
+FB-0351,ORD-01395,BR-02,1,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-20
+FB-0352,ORD-00819,BR-02,2,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-12
+FB-0353,ORD-00369,BR-03,3,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-06
+FB-0354,ORD-00368,BR-03,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-06
+FB-0355,ORD-00547,BR-01,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-08
+FB-0356,ORD-01391,BR-02,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-20
+FB-0357,ORD-00501,BR-03,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-08
+FB-0358,ORD-00194,BR-03,2,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-03
+FB-0359,ORD-01446,BR-03,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-21
+FB-0360,ORD-01506,BR-03,3,Negatif,Makanan enak tapi penyajian lama banget hampir setengah jam menunggu pesanan,2026-10-22
+FB-0361,ORD-01826,BR-02,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-26
+FB-0362,ORD-01274,BR-03,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-18
+FB-0363,ORD-00312,BR-04,2,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-05
+FB-0364,ORD-00470,BR-02,3,Netral,Minuman cepat datang makanan utama agak lama tapi secara umum masih oke,2026-10-07
+FB-0365,ORD-00764,BR-01,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-11
+FB-0366,ORD-01847,BR-01,2,Negatif,Tunggu lama sekali di jam sibuk malam staff kewalahan pesanan iga bakar telat,2026-10-26
+FB-0367,ORD-01806,BR-04,3,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-26
+FB-0368,ORD-01905,BR-02,2,Negatif,Tunggu lama sekali di jam sibuk malam staff kewalahan pesanan iga bakar telat,2026-10-27
+FB-0370,ORD-01444,BR-01,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-21
+FB-0371,ORD-01279,BR-01,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-18
+FB-0372,ORD-00183,BR-03,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-03
+FB-0373,ORD-01000,BR-02,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-15
+FB-0374,ORD-01065,BR-02,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-16
+FB-0375,ORD-01888,BR-01,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-27
+FB-0376,ORD-00130,BR-03,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-02
+FB-0377,ORD-00400,BR-03,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-06
+FB-0379,ORD-00608,BR-04,2,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-09
+FB-0380,ORD-00041,BR-01,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-01
+FB-0381,ORD-00505,BR-01,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-08
+FB-0382,ORD-00533,BR-01,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-08
+FB-0383,ORD-00345,BR-03,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-05
+FB-0384,ORD-00444,BR-02,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-07
+FB-0385,ORD-00203,BR-01,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-03
+FB-0386,ORD-00565,BR-04,3,Netral,Minuman cepat datang makanan utama agak lama tapi secara umum masih oke,2026-10-09
+FB-0387,ORD-00616,BR-03,3,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-09
+FB-0388,ORD-01812,BR-01,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-26
+FB-0389,ORD-00334,BR-04,4,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-05
+FB-0390,ORD-01267,BR-02,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-18
+FB-0391,ORD-00277,BR-01,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-04
+FB-0392,ORD-01405,BR-03,2,Negatif,Tunggu lama sekali di jam sibuk malam staff kewalahan pesanan iga bakar telat,2026-10-20
+FB-0393,ORD-02123,BR-01,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-30
+FB-0395,ORD-01024,BR-01,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-15
+FB-0397,ORD-02073,BR-03,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-30
+FB-0398,ORD-01732,BR-03,1,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-25
+FB-0399,ORD-01935,BR-01,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-28
+FB-0400,ORD-00699,BR-02,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-10
+FB-0401,ORD-01491,BR-02,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-21
+FB-0402,ORD-00497,BR-04,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-08
+FB-0403,ORD-02069,BR-01,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-30
+FB-0404,ORD-01942,BR-01,4,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-28
+FB-0405,ORD-00490,BR-03,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-08
+FB-0406,ORD-01727,BR-01,3,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-25
+FB-0407,ORD-00751,BR-04,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-11
+FB-0408,ORD-01347,BR-04,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-19
+FB-0409,ORD-01355,BR-01,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-20
+FB-0410,ORD-01918,BR-01,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-27
+FB-0411,ORD-01653,BR-01,1,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-24
+FB-0412,ORD-01616,BR-03,3,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-23
+FB-0413,ORD-01670,BR-02,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-24
+FB-0414,ORD-01755,BR-02,3,Netral,Minuman cepat datang makanan utama agak lama tapi secara umum masih oke,2026-10-25
+FB-0415,ORD-00498,BR-02,3,Netral,Minuman cepat datang makanan utama agak lama tapi secara umum masih oke,2026-10-08
+FB-0416,ORD-00895,BR-04,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-13
+FB-0417,ORD-01291,BR-01,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-19
+FB-0418,ORD-01586,BR-03,3,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-23
+FB-0419,ORD-01309,BR-03,2,Negatif,Makanan enak tapi penyajian lama banget hampir setengah jam menunggu pesanan,2026-10-19
+FB-0420,ORD-01917,BR-03,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-27
+FB-0421,ORD-00272,BR-01,1,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-04
+FB-0422,ORD-01160,BR-01,3,Netral,Minuman cepat datang makanan utama agak lama tapi secara umum masih oke,2026-10-17
+FB-0423,ORD-01042,BR-01,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-15
+FB-0424,ORD-00249,BR-01,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-04
+FB-0425,ORD-01096,BR-02,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-16
+FB-0426,ORD-01512,BR-01,3,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-22
+FB-0427,ORD-01630,BR-01,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-24
+FB-0428,ORD-01590,BR-01,2,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-23
+FB-0429,ORD-01367,BR-02,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-20
+FB-0430,ORD-00593,BR-03,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-09
+FB-0431,ORD-00381,BR-01,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-06
+FB-0432,ORD-02117,BR-03,4,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-30
+FB-0433,ORD-01312,BR-02,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-19
+FB-0434,ORD-02120,BR-01,2,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-30
+FB-0435,ORD-01503,BR-01,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-22
+FB-0436,ORD-00987,BR-04,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-15
+FB-0437,ORD-01269,BR-04,1,Negatif,Makanan enak tapi penyajian lama banget hampir setengah jam menunggu pesanan,2026-10-18
+FB-0438,ORD-00074,BR-04,4,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-02
+FB-0439,ORD-00957,BR-03,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-14
+FB-0440,ORD-00269,BR-02,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-04
+FB-0441,ORD-00053,BR-03,4,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-01
+FB-0442,ORD-00207,BR-01,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-03
+FB-0443,ORD-01707,BR-02,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-25
+FB-0444,ORD-01234,BR-04,2,Negatif,Makanan enak tapi penyajian lama banget hampir setengah jam menunggu pesanan,2026-10-18
+FB-0445,ORD-00346,BR-03,1,Negatif,Tunggu lama sekali di jam sibuk malam staff kewalahan pesanan iga bakar telat,2026-10-05
+FB-0446,ORD-01437,BR-01,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-21
+FB-0447,ORD-00641,BR-02,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-10
+FB-0448,ORD-01828,BR-03,3,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-26
+FB-0449,ORD-01036,BR-03,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-15
+FB-0450,ORD-01225,BR-01,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-18
+FB-0451,ORD-01389,BR-01,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-20
+FB-0452,ORD-00969,BR-02,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-14
+FB-0453,ORD-01729,BR-03,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-25
+FB-0454,ORD-00985,BR-01,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-15
+FB-0455,ORD-00443,BR-04,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-07
+FB-0456,ORD-01741,BR-01,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-25
+FB-0457,ORD-00708,BR-03,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-10
+FB-0458,ORD-00637,BR-01,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-10
+FB-0459,ORD-01056,BR-01,2,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-16
+FB-0460,ORD-01277,BR-04,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-18
+FB-0461,ORD-02101,BR-03,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-30
+FB-0462,ORD-00576,BR-03,2,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-09
+FB-0463,ORD-01669,BR-03,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-24
+FB-0464,ORD-00415,BR-03,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-06
+FB-0465,ORD-00615,BR-03,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-09
+FB-0466,ORD-00480,BR-04,3,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-07
+FB-0467,ORD-00453,BR-03,3,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-07
+FB-0468,ORD-00201,BR-01,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-03
+FB-0469,ORD-01517,BR-03,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-22
+FB-0470,ORD-00665,BR-02,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-10
+FB-0471,ORD-00304,BR-04,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-04
+FB-0472,ORD-00787,BR-01,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-11
+FB-0473,ORD-01508,BR-01,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-22
+FB-0474,ORD-00922,BR-04,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-13
+FB-0475,ORD-01177,BR-01,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-17
+FB-0476,ORD-01469,BR-01,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-21
+FB-0477,ORD-00148,BR-04,1,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-03
+FB-0478,ORD-00777,BR-02,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-11
+FB-0479,ORD-00003,BR-02,3,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-01
+FB-0480,ORD-01022,BR-03,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-15
+FB-0481,ORD-00599,BR-03,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-09
+FB-0482,ORD-01985,BR-03,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-28
+FB-0483,ORD-02025,BR-04,4,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-29
+FB-0484,ORD-00353,BR-03,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-05
+FB-0485,ORD-01370,BR-01,3,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-20
+FB-0486,ORD-00425,BR-03,4,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-06
+FB-0487,ORD-00869,BR-01,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-13
+FB-0488,ORD-00276,BR-02,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-04
+FB-0489,ORD-00392,BR-01,3,Netral,Minuman cepat datang makanan utama agak lama tapi secara umum masih oke,2026-10-06
+FB-0490,ORD-00743,BR-02,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-11
+FB-0491,ORD-00513,BR-02,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-08
+FB-0492,ORD-00456,BR-01,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-07
+FB-0493,ORD-00282,BR-02,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-04
+FB-0494,ORD-00193,BR-02,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-03
+FB-0495,ORD-01010,BR-01,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-15
+FB-0496,ORD-00254,BR-01,3,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-04
+FB-0497,ORD-00840,BR-03,3,Netral,Minuman cepat datang makanan utama agak lama tapi secara umum masih oke,2026-10-12
+FB-0498,ORD-01081,BR-01,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-16
+FB-0499,ORD-00555,BR-03,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-09
+FB-0500,ORD-00462,BR-01,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-07
+FB-0501,ORD-00644,BR-02,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-10
+FB-0502,ORD-01175,BR-02,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-17
+FB-0503,ORD-01171,BR-04,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-17
+FB-0504,ORD-00546,BR-01,3,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-08
+FB-0505,ORD-00981,BR-03,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-14
+FB-0506,ORD-00636,BR-03,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-10
+FB-0507,ORD-00734,BR-04,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-11
+FB-0508,ORD-00432,BR-03,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-07
+FB-0509,ORD-00284,BR-03,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-04
+FB-0510,ORD-00786,BR-02,4,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-11
+FB-0511,ORD-01571,BR-03,3,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-23
+FB-0512,ORD-01922,BR-02,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-27
+FB-0513,ORD-00260,BR-02,3,Netral,Minuman cepat datang makanan utama agak lama tapi secara umum masih oke,2026-10-04
+FB-0514,ORD-00430,BR-02,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-06
+FB-0515,ORD-01383,BR-03,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-20
+FB-0516,ORD-00322,BR-03,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-05
+FB-0517,ORD-01899,BR-01,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-27
+FB-0518,ORD-00602,BR-03,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-09
+FB-0519,ORD-00442,BR-03,3,Netral,Minuman cepat datang makanan utama agak lama tapi secara umum masih oke,2026-10-07
+FB-0520,ORD-01990,BR-03,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-28
+FB-0521,ORD-01684,BR-01,4,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-24
+FB-0522,ORD-00808,BR-02,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-12
+FB-0523,ORD-01869,BR-03,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-27
+FB-0524,ORD-01143,BR-02,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-17
+FB-0525,ORD-01088,BR-03,2,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-16
+FB-0526,ORD-01597,BR-03,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-23
+FB-0527,ORD-00607,BR-02,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-09
+FB-0528,ORD-01125,BR-04,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-17
+FB-0529,ORD-00191,BR-01,3,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-03
+FB-0530,ORD-00177,BR-03,3,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-03
+FB-0532,ORD-01445,BR-03,3,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-21
+FB-0533,ORD-01992,BR-01,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-29
+FB-0534,ORD-02104,BR-03,3,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-30
+FB-0535,ORD-00914,BR-03,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-13
+FB-0536,ORD-00837,BR-01,2,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-12
+FB-0537,ORD-00283,BR-02,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-04
+FB-0538,ORD-01637,BR-02,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-24
+FB-0539,ORD-00746,BR-04,2,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-11
+FB-0540,ORD-01573,BR-01,1,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-23
+FB-0541,ORD-00387,BR-01,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-06
+FB-0542,ORD-00231,BR-01,2,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-04
+FB-0543,ORD-00776,BR-02,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-11
+FB-0544,ORD-00604,BR-01,4,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-09
+FB-0545,ORD-01146,BR-03,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-17
+FB-0546,ORD-00538,BR-03,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-08
+FB-0547,ORD-00348,BR-04,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-05
+FB-0548,ORD-02001,BR-03,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-29
+FB-0549,ORD-01384,BR-01,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-20
+FB-0550,ORD-01200,BR-01,4,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-18
+FB-0551,ORD-01643,BR-02,4,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-24
+FB-0552,ORD-00016,BR-01,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-01
+FB-0553,ORD-00731,BR-01,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-11
+FB-0554,ORD-01929,BR-01,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-28
+FB-0555,ORD-01626,BR-03,4,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-24
+FB-0556,ORD-01784,BR-02,3,Negatif,Tunggu lama sekali di jam sibuk malam staff kewalahan pesanan iga bakar telat,2026-10-25
+FB-0557,ORD-01752,BR-03,4,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-25
+FB-0558,ORD-00973,BR-01,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-14
+FB-0559,ORD-00483,BR-01,3,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-07
+FB-0560,ORD-01890,BR-01,2,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-27
+FB-0561,ORD-00208,BR-02,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-03
+FB-0562,ORD-01278,BR-03,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-18
+FB-0563,ORD-01120,BR-03,2,Negatif,Antri meja penuh saat weekend pelayanan dapur lambat pesanan datang tidak bersamaan,2026-10-17
+FB-0564,ORD-01400,BR-03,2,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-20
+FB-0565,ORD-01376,BR-02,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-20
+FB-0566,ORD-01728,BR-01,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-25
+FB-0567,ORD-01402,BR-02,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-20
+FB-0568,ORD-01480,BR-01,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-21
+FB-0569,ORD-01493,BR-02,1,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-21
+FB-0570,ORD-01409,BR-02,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-20
+FB-0571,ORD-00721,BR-01,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-11
+FB-0572,ORD-00613,BR-03,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-09
+FB-0573,ORD-00045,BR-01,5,Positif,Teh talua modern unik enak banget bakal balik lagi bareng teman,2026-10-01
+FB-0574,ORD-00285,BR-02,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-04
+FB-0575,ORD-01164,BR-02,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-17
+FB-0576,ORD-00107,BR-04,3,Negatif,Makanan enak tapi penyajian lama banget hampir setengah jam menunggu pesanan,2026-10-02
+FB-0577,ORD-01043,BR-01,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-15
+FB-0578,ORD-01359,BR-03,4,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-20
+FB-0579,ORD-01255,BR-04,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-18
+FB-0580,ORD-00113,BR-04,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-02
+FB-0581,ORD-02076,BR-04,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-30
+FB-0582,ORD-00516,BR-03,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-08
+FB-0583,ORD-02105,BR-02,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-30
+FB-0584,ORD-00950,BR-02,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-14
+FB-0585,ORD-00812,BR-01,4,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-12
+FB-0586,ORD-00758,BR-01,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-11
+FB-0587,ORD-01174,BR-02,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-17
+FB-0588,ORD-01373,BR-04,4,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-20
+FB-0589,ORD-02032,BR-01,2,Negatif,Pesanan lama banget keluar padahal lapar iga bakar telat datang sudah agak dingin,2026-10-29
+FB-0590,ORD-00871,BR-01,5,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-13
+FB-0591,ORD-00075,BR-02,3,Negatif,Delivery telat datang makanan sudah dingin sambal kurang hangat tolong dipercepat,2026-10-02
+FB-0592,ORD-00851,BR-04,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-12
+FB-0593,ORD-01286,BR-02,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-18
+FB-0595,ORD-00683,BR-03,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-10
+FB-0596,ORD-00500,BR-04,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-08
+FB-0597,ORD-01133,BR-03,4,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-17
+FB-0598,ORD-00525,BR-03,3,Netral,Minuman cepat datang makanan utama agak lama tapi secara umum masih oke,2026-10-08
+FB-0599,ORD-01661,BR-04,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-24
+FB-0600,ORD-02106,BR-02,4,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-30
+FB-0601,ORD-02114,BR-01,3,Netral,Tempat oke nyaman harga sedikit mahal untuk porsi daging tapi rasa lumayan,2026-10-30
+FB-0602,ORD-00796,BR-04,5,Positif,Soto padang gurih hangat pelayanan cepat tempat strategis nyaman,2026-10-12
+FB-0603,ORD-01644,BR-02,2,Negatif,Waktu tunggu terlalu lama pas jam makan siang antri panjang station grill lambat,2026-10-24
+FB-0604,ORD-01048,BR-02,5,Positif,Es kopi susu aren juara cepat disajikan harga sesuai kualitas mantap,2026-10-16
+FB-0605,ORD-00323,BR-01,5,Positif,Menu lengkap rasa konsisten enak pelayanan kasir cepat dan informatif,2026-10-05
+FB-0606,ORD-00890,BR-03,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-13
+FB-0607,ORD-00422,BR-01,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-06
+FB-0608,ORD-00783,BR-01,5,Positif,Ayam bakar madu lembut bumbu autentik nusantara staff sangat ramah,2026-10-11
+FB-0609,ORD-01250,BR-01,3,Netral,Rasa cukup enak standar porsi lumayan waktu tunggu agak lama saat ramai,2026-10-18
+FB-0610,ORD-00321,BR-01,5,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-05
+FB-0611,ORD-00235,BR-03,5,Positif,Rasa iga bakar mantap banget bumbu meresap pelayanan ramah tempat nyaman,2026-10-04
+FB-0612,ORD-01797,BR-02,4,Positif,Tempat estetik bersih wifi kencang minuman segar cocok untuk nongkrong,2026-10-26
+FB-0613,ORD-01882,BR-03,4,Positif,Nasi goreng dendeng enak porsi pas suasana bersih cocok buat keluarga,2026-10-27

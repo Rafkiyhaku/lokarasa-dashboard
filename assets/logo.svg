@@ -1,0 +1,21 @@
+<svg width="720" height="200" viewBox="0 0 720 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E2A33"/>
+      <stop offset="60%" stop-color="#163F4D"/>
+      <stop offset="100%" stop-color="#1F5668"/>
+    </linearGradient>
+    <linearGradient id="iconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D97736"/>
+      <stop offset="100%" stop-color="#B85C22"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="712" height="192" rx="28" fill="url(#bgGrad)"/>
+  <rect x="4" y="182" width="712" height="14" rx="7" fill="#D97736"/>
+  <rect x="34" y="34" width="128" height="128" rx="28" fill="url(#iconGrad)"/>
+  <circle cx="98" cy="68" r="11" fill="#FFFFFF"/>
+  <path d="M58 126 C58 98 76 80 98 80 C120 80 138 98 138 126 Z" fill="#FFFFFF"/>
+  <rect x="50" y="132" width="96" height="12" rx="6" fill="#FDE6D4"/>
+  <text x="194" y="106" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="66" font-weight="800" fill="#FFFFFF" letter-spacing="-1">LokaRasa</text>
+  <text x="197" y="144" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#FDE6D4" letter-spacing="5">KITCHEN ANALYTICS</text>
+</svg>

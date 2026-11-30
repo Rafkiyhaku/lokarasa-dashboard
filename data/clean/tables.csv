@@ -1,0 +1,48 @@
+table_id,branch_id,table_number,capacity,zone
+TB-001,BR-01,M-01,4,Indoor AC
+TB-002,BR-01,M-02,4,Indoor AC
+TB-003,BR-01,M-03,6,Indoor AC
+TB-004,BR-01,M-04,4,Indoor AC
+TB-005,BR-01,M-05,2,Indoor AC
+TB-006,BR-01,M-06,6,Indoor AC
+TB-007,BR-01,M-07,4,Indoor AC
+TB-008,BR-01,M-08,4,Indoor AC
+TB-009,BR-01,M-09,2,Indoor AC
+TB-010,BR-01,M-10,4,Semi-Outdoor
+TB-011,BR-01,M-11,4,Semi-Outdoor
+TB-012,BR-01,M-12,6,Semi-Outdoor
+TB-013,BR-01,M-13,4,Semi-Outdoor
+TB-014,BR-01,M-14,4,Semi-Outdoor
+TB-015,BR-02,M-01,4,Indoor AC
+TB-016,BR-02,M-02,2,Indoor AC
+TB-017,BR-02,M-03,4,Indoor AC
+TB-018,BR-02,M-04,2,Indoor AC
+TB-019,BR-02,M-05,4,Indoor AC
+TB-020,BR-02,M-06,4,Indoor AC
+TB-021,BR-02,M-07,4,Indoor AC
+TB-022,BR-02,M-08,4,Semi-Outdoor
+TB-023,BR-02,M-09,6,Semi-Outdoor
+TB-024,BR-02,M-10,6,Semi-Outdoor
+TB-025,BR-02,M-11,4,Semi-Outdoor
+TB-026,BR-03,M-01,2,Indoor AC
+TB-027,BR-03,M-02,4,Indoor AC
+TB-028,BR-03,M-03,2,Indoor AC
+TB-029,BR-03,M-04,2,Indoor AC
+TB-030,BR-03,M-05,4,Indoor AC
+TB-031,BR-03,M-06,4,Indoor AC
+TB-032,BR-03,M-07,6,Indoor AC
+TB-033,BR-03,M-08,4,Semi-Outdoor
+TB-034,BR-03,M-09,4,Semi-Outdoor
+TB-035,BR-03,M-10,4,Semi-Outdoor
+TB-036,BR-03,M-11,2,Semi-Outdoor
+TB-037,BR-03,M-12,2,Semi-Outdoor
+TB-038,BR-04,M-01,4,Indoor AC
+TB-039,BR-04,M-02,2,Indoor AC
+TB-040,BR-04,M-03,4,Indoor AC
+TB-041,BR-04,M-04,4,Indoor AC
+TB-042,BR-04,M-05,4,Indoor AC
+TB-043,BR-04,M-06,4,Indoor AC
+TB-044,BR-04,M-07,4,Semi-Outdoor
+TB-045,BR-04,M-08,4,Semi-Outdoor
+TB-046,BR-04,M-09,4,Semi-Outdoor
+TB-047,BR-04,M-10,4,Semi-Outdoor
