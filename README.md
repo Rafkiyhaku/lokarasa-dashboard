@@ -38,22 +38,3 @@ lokarasa-dashboard/
 └── README.md
 ```
 
-## Cara Menjalankan di VS Code (Lokal)
-1. Ekstrak arsip proyek lalu buka folder `lokarasa-dashboard` di **VS Code**.
-2. Buat dan aktifkan virtual environment (disarankan):
-   ```bash
-   python -m venv .venv
-   # Windows:
-   .venv\Scripts\activate
-   # macOS / Linux:
-   source .venv/bin/activate
-   ```
-3. Instal seluruh pustaka:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Jalankan dashboard interaktif Streamlit:
-   ```bash
-   streamlit run app/main.py
-   ```
-5. Buka `http://localhost:8501` di browser.
